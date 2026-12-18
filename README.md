@@ -1,6 +1,8 @@
 
 # Happy Hacking Space - Article Hub
 
+English · [Kurmancî](README.kmr.md)
+
 ## Prepare repository
  - **Organize Markdown Files by Category**:
     - Create folders in the repository to represent categories, e.g., 
